@@ -1,0 +1,9 @@
+An Nguyen - Frontend Developer CV Placeholder
+
+Replace this file with your production CV PDF before deployment.
+
+Core strengths:
+- Next.js, React, TypeScript
+- SEO-friendly implementation
+- Accessible, responsive UI systems
+- Performance-focused frontend architecture

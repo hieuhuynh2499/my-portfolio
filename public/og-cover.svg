@@ -1,0 +1,17 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="url(#paint0_linear)"/>
+  <circle cx="1040" cy="120" r="210" fill="#2EA8FF" fill-opacity="0.25"/>
+  <circle cx="180" cy="530" r="220" fill="#3CE7D9" fill-opacity="0.2"/>
+  <rect x="120" y="120" width="960" height="390" rx="28" fill="#0D1326" fill-opacity="0.88" stroke="#3A4B75"/>
+  <text x="180" y="255" fill="#A9D8FF" font-size="28" font-family="Manrope, sans-serif">An Nguyen</text>
+  <text x="180" y="325" fill="#F2F6FF" font-size="58" font-weight="700" font-family="Manrope, sans-serif">Senior Frontend Developer</text>
+  <text x="180" y="380" fill="#C7D3EF" font-size="26" font-family="Manrope, sans-serif">Modern Next.js interfaces with strong SEO and performance.</text>
+  <rect x="180" y="420" width="250" height="48" rx="24" fill="#2EA8FF"/>
+  <text x="305" y="451" fill="#05111E" font-size="20" text-anchor="middle" font-family="Manrope, sans-serif">annguyen.dev</text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="150" y1="40" x2="1010" y2="620" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0A1020"/>
+      <stop offset="1" stop-color="#04070E"/>
+    </linearGradient>
+  </defs>
+</svg>
